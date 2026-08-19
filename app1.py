@@ -126,7 +126,7 @@ Answer:
     )
 
     llm = ChatGoogleGenerativeAI(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash",
         temperature=1.0,
        google_api_key=GOOGLE_API_KEY
     )
